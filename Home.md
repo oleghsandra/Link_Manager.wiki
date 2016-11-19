@@ -1,1 +1,1 @@
-Welcome to the Link_Manager wiki!
+![](http://res.cloudinary.com/dubbhhxmr/image/upload/v1479573396/LinkManagerInstructions_jbjwxr.png)
